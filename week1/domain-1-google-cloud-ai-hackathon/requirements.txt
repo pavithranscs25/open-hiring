@@ -1,0 +1,5 @@
+# Week 1 uses Python standard library only.
+# Planned packages for Weeks 2-3 (data cleaning & mini-analysis):
+# jupyter
+# pandas
+# matplotlib
